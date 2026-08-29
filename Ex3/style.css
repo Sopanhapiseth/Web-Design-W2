@@ -1,0 +1,26 @@
+.container {
+    background-color: gray;
+    padding:  30px 100px;
+}
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+}
+.btn-green {
+    background-color: green;
+}
+.btn-orange {
+    background-color: orange;
+}
+.btn-purple {
+    background-color: purple;
+}
