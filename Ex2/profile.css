@@ -1,0 +1,31 @@
+.container {
+    border: 2px solid;
+    width: 385px;
+    height: 525px;
+
+}
+#description {
+    text-align: center;
+}
+.spancon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+img {
+    width: 150px;
+    border-radius:100%;
+    background-size: cover;
+    display: block;
+    margin: auto;
+}
+#status {
+    text-align: center;
+}
+hr {
+    margin: -30% 10%;
+
+}
+
+
